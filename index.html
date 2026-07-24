@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balance Gym | Premium Supplements Store — Egypt</title>
+  <meta name="description" content="Balance Gym — The ultimate destination for premium whey protein, creatine & vitamins in Egypt. 100% authentic. Fast delivery. Beast Mode activated." />
+  <meta name="theme-color" content="#09090B" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       LOADING SCREEN
+  ══════════════════════════════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">
+      <img src="logo.jpeg" alt="Balance Gym Logo" />
+      <div class="loader-brand">Balance <span>Gym</span></div>
+    </div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+    <p class="loader-quote">NO PAIN · NO GAIN · NO LIMITS</p>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       MOTIVATIONAL TICKER
+  ══════════════════════════════════════ -->
+  <div class="ticker-bar" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <span class="ticker-item">No Pain, No Gain <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Shipping to All Governorates of Egypt <span class="ticker-dot"></span></span>
+      <span class="ticker-item">100% Original & Authentic Supplements <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Train Hard, Win Easy <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Beast Mode: ON <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Champions Are Made, Not Born <span class="ticker-dot"></span></span>
+      <!-- Duplicate for seamless loop -->
+      <span class="ticker-item">No Pain, No Gain <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Shipping to All Governorates of Egypt <span class="ticker-dot"></span></span>
+      <span class="ticker-item">100% Original & Authentic Supplements <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Train Hard, Win Easy <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Beast Mode: ON <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Champions Are Made, Not Born <span class="ticker-dot"></span></span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       HEADER
+  ══════════════════════════════════════ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Balance Gym Home">
+        <img src="logo.jpeg" alt="Balance Gym" />
+        <span class="brand-text">Balance <span>Gym</span></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#categories" data-nav="categories">Categories</a></li>
+          <li><a href="#best-sellers" data-nav="best-sellers">Best Sellers</a></li>
+          <li><a href="#protein" data-nav="protein">Protein</a></li>
+          <li><a href="#creatine" data-nav="creatine">Creatine</a></li>
+          <li><a href="calculator.html">Calculator 🧮</a></li>
+          <li><a href="#faq" data-nav="faq">FAQ</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
+          <li><a href="checkout.html" class="nav-cta">Order Now →</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="checkout.html" class="cart-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+          </svg>
+          <span class="cart-badge" data-cart-count hidden>0</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════
+       HERO SECTION (XProtein Banner Style)
+  ══════════════════════════════════════ -->
+  <section class="hero-section" aria-label="Hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-bg-glow"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot"></span>
+          100% Authentic Supplements
+        </div>
+
+        <h1>
+          Fuel Your <span class="brand-highlight">Beast Mode</span><br />
+          at Balance Gym
+        </h1>
+
+        <p class="hero-quote">"No Pain, No Gain — Push Past Your Limits"</p>
+
+        <p class="hero-sub">
+          Premium whey protein, creatine & vitamins imported directly from top official brands. Fast delivery across all Egypt.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#protein" class="btn btn-primary" id="heroShopProtein">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M13 2.05V2c0-1.1-.9-2-2-2s-2 .9-2 2v.05C4.41 2.55 1 6.21 1 10.67c0 4.64 3.67 8.41 8.23 8.64.15.01.27.19.27.37V22h5v-2.32c0-.18.12-.36.27-.37C19.33 19.08 23 15.31 23 10.67c0-4.46-3.41-8.12-10-8.62z" />
+            </svg>
+            Shop Protein
+          </a>
+          <a href="#creatine" class="btn btn-outline" id="heroShopCreatine">
+            Shop Creatine →
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>100%</strong>
+            <span>Authentic</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <strong>2-4</strong>
+            <span>Days Delivery</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <strong>15+</strong>
+            <span>Products</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase" aria-hidden="true">
+        <div class="hero-showcase-ring"></div>
+        <div class="hero-showcase-ring-2"></div>
+        <div class="hero-glow-circle"></div>
+
+        <div class="hero-image-wrapper">
+          <img src="banner/hero_protein.png" alt="Gold Standard Whey Protein" />
+        </div>
+
+        <div class="hero-badge-float hero-badge-1">
+          <div class="badge-icon">🏆</div>
+          <div class="badge-text">
+            <strong>#1 Best Seller</strong>
+            <span>Gold Standard Whey</span>
+          </div>
+        </div>
+
+        <div class="hero-badge-float hero-badge-2">
+          <div class="badge-icon">⚡</div>
+          <div class="badge-text">
+            <strong>Fast Delivery</strong>
+            <span>All Egypt</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       STATS BAR
+  ══════════════════════════════════════ -->
+  <section class="stats-bar" aria-label="Key figures">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Happy Athletes</span>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Premium Products</span>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Original & Authentic</span>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <span class="stat-number">2-4</span>
+          <span class="stat-label">Days Nationwide</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- ══════════════════════════════════════
+         SHOP BY CATEGORY (XProtein Style Category Grid)
+  ══════════════════════════════════════ -->
+    <section class="section section-alt" id="categories" data-section="categories">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-eyebrow">🛍️ Explore Categories</span>
+          <h2>Shop By <span>Category</span></h2>
+          <p>Find the exact supplements for your fitness goals — Muscle Building, Pure Power, Energy, or Health.</p>
+        </div>
+
+        <div class="categories-grid">
+          <a href="#protein" class="cat-card reveal">
+            <img src="categories/cat_protein.png" alt="Whey Protein" class="cat-card-img" />
+            <div class="cat-card-info">
+              <h3>Whey Protein</h3>
+              <span>Isolate, Concentrate & Blends</span>
+            </div>
+            <span class="cat-card-arrow">→</span>
+          </a>
+
+          <a href="#creatine" class="cat-card reveal reveal-delay-1">
+            <img src="categories/cat_creatine.png" alt="Creatine Power" class="cat-card-img" />
+            <div class="cat-card-info">
+              <h3>Creatine Power</h3>
+              <span>Monohydrate & Micronized</span>
+            </div>
+            <span class="cat-card-arrow">→</span>
+          </a>
+
+          <a href="#vitamins" class="cat-card reveal reveal-delay-2">
+            <img src="categories/cat_preworkout.png" alt="Pre-Workout & Power" class="cat-card-img" />
+            <div class="cat-card-info">
+              <h3>Pre-Workout & Power</h3>
+              <span>Energy & Muscle Pumps</span>
+            </div>
+            <span class="cat-card-arrow">→</span>
+          </a>
+
+          <a href="#protein" class="cat-card reveal reveal-delay-3">
+            <img src="categories/cat_massgainer.png" alt="Mass Gainers" class="cat-card-img" />
+            <div class="cat-card-info">
+              <h3>Mass Gainers</h3>
+              <span>High Calorie & Carbs</span>
+            </div>
+            <span class="cat-card-arrow">→</span>
+          </a>
+
+          <a href="#vitamins" class="cat-card reveal">
+            <img src="categories/cat_fatburner.png" alt="Fat Burners" class="cat-card-img" />
+            <div class="cat-card-info">
+              <h3>Fat Burners</h3>
+              <span>Shredding & Metabolism</span>
+            </div>
+            <span class="cat-card-arrow">→</span>
+          </a>
+
+          <a href="#vitamins" class="cat-card reveal reveal-delay-1">
+            <img src="categories/cat_vitamins.png" alt="Vitamins & Immunity" class="cat-card-img" />
+            <div class="cat-card-info">
+              <h3>Vitamins & Health</h3>
+              <span>Omega-3, Zinc & Multivitamins</span>
+            </div>
+            <span class="cat-card-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         LIVE SEARCH & CATEGORY FILTER BAR
+  ══════════════════════════════════════ -->
+    <section class="section-search-filter" aria-label="Search and Filter">
+      <div class="container">
+        <div class="store-filter-bar reveal">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+            </svg>
+            <input type="text" id="searchInput" placeholder="Search supplements by name or brand (e.g. ON, Whey, Creatine)..." />
+          </div>
+          <div class="filter-pills" id="filterPills">
+            <button type="button" class="filter-pill is-active" data-filter="all">All Products</button>
+            <button type="button" class="filter-pill" data-filter="protein">Whey Protein</button>
+            <button type="button" class="filter-pill" data-filter="creatine">Creatine</button>
+            <button type="button" class="filter-pill" data-filter="bestsellers">Best Sellers 🔥</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         BEST SELLERS (XProtein EG Style Featured Section)
+  ══════════════════════════════════════ -->
+    <section class="section" id="best-sellers" data-section="best-sellers">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-eyebrow">🔥 Top Rated</span>
+          <h2>Best <span>Sellers</span></h2>
+          <p>The most popular supplements chosen by professional athletes across Egypt.</p>
+        </div>
+
+        <div class="products-grid" id="bestSellersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Motivational Banner -->
+    <section class="quote-section" aria-hidden="true">
+      <div class="container">
+        <p class="quote-main">"Train Hard,<br /><span>Win Easy"</span></p>
+        <p class="quote-sub">— The Balance Gym Mindset</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         PROTEIN SECTION
+  ══════════════════════════════════════ -->
+    <section class="section section-alt" id="protein" data-section="protein">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-eyebrow">💪 Muscle Fuel</span>
+          <h2>Premium <span>Protein</span> Collection</h2>
+          <p>Build lean muscle, accelerate recovery. Whey isolate, concentrate & blends from the world's top brands — delivered to your door.</p>
+        </div>
+        <div class="products-grid" id="proteinGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CREATINE SECTION
+  ══════════════════════════════════════ -->
+    <section class="section" id="creatine" data-section="creatine">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-eyebrow">⚡ Power Boost</span>
+          <h2>Explosive <span>Creatine</span> Power</h2>
+          <p>Micronized creatine monohydrate for maximum strength, explosive power & muscle pumps. From Optimum Nutrition, Scitec & more.</p>
+        </div>
+        <div class="products-grid" id="creatineGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         VITAMINS & ESSENTIALS
+  ══════════════════════════════════════ -->
+    <section class="section section-alt" id="vitamins" data-section="vitamins">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-eyebrow">🌟 Recovery & Health</span>
+          <h2>Vitamins & <span>Essentials</span></h2>
+          <p>Complete your supplement stack. Omega-3, multivitamins & zinc formulated for athletes to maximize performance & immunity.</p>
+        </div>
+        <div class="coming-soon-wrapper reveal">
+          <div class="cs-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z" />
+            </svg>
+          </div>
+          <h3>Coming Soon — Drop Incoming</h3>
+          <p>Vitamins, Omega-3, Zinc & Multivitamins designed specifically for serious athletes. Stay tuned — your complete stack is almost ready.</p>
+          <a href="https://wa.me/201023611198" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" id="vitaminWhatsapp">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.447 20.452a9.713 9.713 0 0 0 2.825-6.883c0-5.372-4.37-9.743-9.742-9.743-5.37 0-9.742 4.371-9.742 9.743 0 1.718.448 3.4 1.301 4.885L3.6 23.6l5.228-1.372a9.697 9.697 0 0 0 4.673 1.196c5.37 0 9.742-4.371 9.742-9.743-.004-.766-.1-1.523-.296-2.229zM13.5 20.25c-1.468 0-2.909-.387-4.185-1.12l-.3-.178-3.109.816.83-3.031-.196-.312a7.65 7.65 0 0 1-1.17-4.182c0-4.225 3.438-7.663 7.663-7.663 4.223 0 7.662 3.438 7.662 7.663.003 4.228-3.437 7.67-7.662 7.67zm4.218-5.786c-.231-.115-1.365-.673-1.577-.75-.21-.078-.364-.117-.518.115-.153.232-.596.75-.73.91-.135.078-.27.116-.54-.251-.83-.74-1.748-1.559-2.476-2.209-.563-.504-.945-1.096-1.061-1.29-.115-.192-.012-.296.084-.391.087-.086.192-.224.288-.337.097-.112.128-.192.193-.321.064-.128.032-.24-.016-.337-.048-.096-.414-1.026-.567-1.394-.15-.36-.31-.31-.424-.316-.11-.005-.236-.006-.363-.006-.128 0-.337.048-.514.24-.176.192-.673.658-.673 1.603 0 .945.688 1.86.784 1.99.096.128 1.353 2.067 3.28 2.898.458.197.816.315 1.095.403.46.146.88.125 1.21.076.37-.054 1.135-.464 1.295-.912.16-.448.16-.833.112-.912-.047-.08-.176-.128-.407-.243z" />
+            </svg>
+            Pre-order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         WHY US / FEATURES
+  ══════════════════════════════════════ -->
+    <section class="features-section" aria-label="Why Balance Gym">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-eyebrow">🏆 Our Edge</span>
+          <h2>Why Choose <span>Balance Gym</span>?</h2>
+          <p>We don't just sell supplements — we fuel champions. Here's what sets us apart from the rest.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
+              </svg>
+            </div>
+            <h3>100% Authentic</h3>
+            <p>Every product is imported directly from official distributors. No fakes, no counterfeits — only genuine supplements.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
+              </svg>
+            </div>
+            <h3>Fast Nationwide Delivery</h3>
+            <p>Your order delivered in 2-4 business days, anywhere in Egypt. Because your gains can't wait.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z" />
+              </svg>
+            </div>
+            <h3>Best Price Guarantee</h3>
+            <p>We offer the most competitive prices in Egypt for 40 & 80 serving packs. Maximum value, minimum cost.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z" />
+              </svg>
+            </div>
+            <h3>Expert Support</h3>
+            <p>Gym coaches & nutrition experts available to help you build the perfect supplement stack — completely free.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         FAQ SECTION (الأسئلة الشائعة)
+  ══════════════════════════════════════ -->
+    <section class="section section-alt" id="faq" data-section="faq">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-eyebrow">❓ Got Questions?</span>
+          <h2>Frequently Asked <span>Questions</span></h2>
+          <p>Everything you need to know about our authentic supplements, delivery, and payment options.</p>
+        </div>
+
+        <div class="faq-accordion reveal">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>1. Are all supplements 100% authentic & original?</span>
+              <span class="faq-icon">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes, 100%! All our supplements are imported directly from accredited official distributors in Egypt. Every tub includes lot numbers and seals for absolute peace of mind.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>2. How long does delivery take to my governorate?</span>
+              <span class="faq-icon">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Delivery takes 24 to 48 hours for Greater Cairo (Cairo, Giza, Qalyubia), and 2 to 4 business days for all other governorates across Egypt.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>3. What payment methods do you accept?</span>
+              <span class="faq-icon">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>We accept Cash on Delivery (COD) as well as direct Instant Order via WhatsApp for instant assistance and fast dispatch.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>4. How do I choose between 40 and 80 servings?</span>
+              <span class="faq-icon">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>The 40-serving pack is perfect if you're trying a new flavor, while the 80-serving pack gives you the best price value per serving for long-term gains.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CONTACT SECTION
+  ══════════════════════════════════════ -->
+    <section class="contact-section" id="contact" data-section="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="contact-content reveal">
+            <span class="section-eyebrow">📞 Get In Touch</span>
+            <h2>Ready to <span>Order</span>?<br />We're Here For You</h2>
+            <p>Have questions about your supplement stack? Want expert advice? Reach out directly — our team is always ready to help you hit your goals.</p>
+            <div class="contact-actions">
+              <a href="https://wa.me/201023611198" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" id="contactWhatsapp">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.447 20.452a9.713 9.713 0 0 0 2.825-6.883c0-5.372-4.37-9.743-9.742-9.743-5.37 0-9.742 4.371-9.742 9.743 0 1.718.448 3.4 1.301 4.885L3.6 23.6l5.228-1.372a9.697 9.697 0 0 0 4.673 1.196c5.37 0 9.742-4.371 9.742-9.743-.004-.766-.1-1.523-.296-2.229zM13.5 20.25c-1.468 0-2.909-.387-4.185-1.12l-.3-.178-3.109.816.83-3.031-.196-.312a7.65 7.65 0 0 1-1.17-4.182c0-4.225 3.438-7.663 7.663-7.663 4.223 0 7.662 3.438 7.662 7.663.003 4.228-3.437 7.67-7.662 7.67zm4.218-5.786c-.231-.115-1.365-.673-1.577-.75-.21-.078-.364-.117-.518.115-.153.232-.596.75-.73.91-.135.078-.27.116-.54-.251-.83-.74-1.748-1.559-2.476-2.209-.563-.504-.945-1.096-1.061-1.29-.115-.192-.012-.296.084-.391.087-.086.192-.224.288-.337.097-.112.128-.192.193-.321.064-.128.032-.24-.016-.337-.048-.096-.414-1.026-.567-1.394-.15-.36-.31-.31-.424-.316-.11-.005-.236-.006-.363-.006-.128 0-.337.048-.514.24-.176.192-.673.658-.673 1.603 0 .945.688 1.86.784 1.99.096.128 1.353 2.067 3.28 2.898.458.197.816.315 1.095.403.46.146.88.125 1.21.076.37-.054 1.135-.464 1.295-.912.16-.448.16-.833.112-.912-.047-.08-.176-.128-.407-.243z" />
+                </svg>
+                WhatsApp Us
+              </a>
+              <a href="https://instagram.com" class="btn btn-outline" target="_blank" rel="noopener noreferrer" id="contactInstagram">Instagram</a>
+              <a href="https://facebook.com" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" id="contactFacebook">Facebook</a>
+            </div>
+          </div>
+
+          <div class="contact-card-box reveal reveal-delay-2">
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                  </svg>
+                </div>
+                <div class="contact-info-text">
+                  <strong>WhatsApp &amp; Calls</strong>
+                  <span>+20 102 361 1198</span>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                  </svg>
+                </div>
+                <div class="contact-info-text">
+                  <strong>Email Support</strong>
+                  <span>orders@balancegym.eg</span>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                  </svg>
+                </div>
+                <div class="contact-info-text">
+                  <strong>Delivery</strong>
+                  <span>All Egypt — 2 to 4 business days</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.jpeg" alt="Balance Gym" />
+          <div class="footer-brand-name">Balance <span>Gym</span></div>
+          <p>Premium supplements, authentic products, and expert guidance to help you become the best version of yourself.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" class="footer-social-btn" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" /></svg>
+            </a>
+            <a href="https://facebook.com" class="footer-social-btn" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" /></svg>
+            </a>
+            <a href="https://wa.me/201023611198" class="footer-social-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <nav class="footer-links" aria-label="Shop links">
+            <a href="#categories">Shop by Category</a>
+            <a href="#best-sellers">Best Sellers</a>
+            <a href="#protein">Protein Supplements</a>
+            <a href="#creatine">Creatine Powders</a>
+            <a href="checkout.html">My Cart</a>
+          </nav>
+        </div>
+
+        <div class="footer-col">
+          <h4>Info</h4>
+          <nav class="footer-links" aria-label="Info links">
+            <a href="#contact">Contact Us</a>
+            <a href="#contact">Order Tracking</a>
+            <a href="#contact">Return Policy</a>
+            <a href="#contact">Authenticity</a>
+          </nav>
+        </div>
+
+        <div class="footer-col">
+          <h4>Motivation</h4>
+          <div class="footer-links" style="gap: 12px; display: grid;">
+            <span style="font-size: 0.85rem; color: var(--text-muted); font-style: italic; line-height: 1.6;">"No Pain, No Gain"</span>
+            <span style="font-size: 0.85rem; color: var(--text-muted); font-style: italic; line-height: 1.6;">"Champions Are Made, Not Born"</span>
+            <span style="font-size: 0.85rem; color: var(--text-muted); font-style: italic; line-height: 1.6;">"Earn Your Body Every Day"</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 <span>Balance Gym</span>. All rights reserved. Made for champions.</p>
+        <div class="footer-quotes">
+          <span>No Pain · No Gain</span>
+          <span>Beast Mode ON</span>
+          <span>Fuel Your Greatness</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Order Button -->
+  <a id="floatingWa" href="https://wa.me/201023611198" target="_blank" rel="noopener noreferrer" aria-label="Order on WhatsApp">
+    <div class="wa-icon-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+    </div>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <!-- Quick View Glassmorphic Modal -->
+  <div class="quickview-overlay" id="quickViewOverlay" aria-hidden="true" onclick="if(event.target===this) closeQuickView()">
+    <div class="quickview-modal" role="dialog" aria-modal="true">
+      <button type="button" class="quickview-close" onclick="closeQuickView()" aria-label="Close modal">✕</button>
+      <div id="quickViewBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scroll To Top -->
+  <button id="scrollTop" aria-label="Scroll to top" title="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14z" />
+    </svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Render best sellers grid
+    const bestSellerIds = ['scitec-whey', 'on-gold-chocolate', 'crea-power', 'on-creatine'];
+    document.getElementById('bestSellersGrid').innerHTML =
+      bestSellerIds.map((id, idx) => renderProductCard(id, idx)).join('');
+
+    // Render category grids
+    document.getElementById('proteinGrid').innerHTML =
+      PROTEIN_IDS.map((id, idx) => renderProductCard(id, idx)).join('');
+    document.getElementById('creatineGrid').innerHTML =
+      CREATINE_IDS.map((id, idx) => renderProductCard(id, idx)).join('');
+  </script>
+</body>
+</html>

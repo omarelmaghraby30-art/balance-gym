@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Calculate your daily TDEE calories, macros, and recommended supplement stack with Balance Gym's Smart Nutrition Engine." />
+  <title>TDEE & Calories Calculator — Balance Gym Supplements</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-overlay" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-spinner"></div>
+      <span class="loader-text">NO PAIN NO GAIN</span>
+    </div>
+  </div>
+
+  <!-- Announcement Ticker -->
+  <aside class="ticker-bar" aria-label="Announcements">
+    <div class="ticker-track">
+      <span class="ticker-item">🚚 Nationwide Shipping Across Egypt</span>
+      <span class="ticker-item">🔥 NO PAIN NO GAIN</span>
+      <span class="ticker-item">🏆 100% Original & Authentic Supplements</span>
+      <span class="ticker-item">💬 Order Direct via WhatsApp: +20 102 361 1198</span>
+      <span class="ticker-item">🚚 Nationwide Shipping Across Egypt</span>
+      <span class="ticker-item">🔥 NO PAIN NO GAIN</span>
+      <span class="ticker-item">🏆 100% Original & Authentic Supplements</span>
+      <span class="ticker-item">💬 Order Direct via WhatsApp: +20 102 361 1198</span>
+    </div>
+  </aside>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Balance Gym Home">
+        <div class="brand-badge">BG</div>
+        <div class="brand-text">
+          <span class="brand-name">BALANCE GYM</span>
+          <span class="brand-tagline">EST. 2024 · CAIRO</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html#categories">Categories</a></li>
+          <li><a href="index.html#best-sellers">Best Sellers</a></li>
+          <li><a href="index.html#protein">Protein</a></li>
+          <li><a href="index.html#creatine">Creatine</a></li>
+          <li><a href="calculator.html" class="is-active">Calculator 🧮</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="checkout.html" class="cart-trigger" aria-label="Shopping Cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: calc(var(--header-h) + 44px + 30px); min-height: 80vh;">
+    <!-- ══════════════════════════════════════
+         DEDICATED CALORIES & TDEE CALCULATOR PAGE
+  ══════════════════════════════════════ -->
+    <section class="section section-calc" id="calculator" data-section="calculator">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-eyebrow">⚡ Smart Nutrition Engine</span>
+          <h2>TDEE & Calories <span>Calculator</span></h2>
+          <p>Calculate your daily target calories, macro splits, and get personalized supplement recommendations based on your goal!</p>
+        </div>
+
+        <div class="calc-widget-container reveal">
+          <!-- Left Inputs Panel -->
+          <div class="calc-inputs-panel">
+            <!-- Gender Select -->
+            <div class="calc-group">
+              <label class="calc-label">Gender (الجنس)</label>
+              <div class="calc-gender-toggle">
+                <button type="button" class="gender-btn is-active" data-gender="male">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14h-2v-4H9V10h2V8h2v2h2v2h-2z"/></svg>
+                  <span>Male (ذكر)</span>
+                </button>
+                <button type="button" class="gender-btn" data-gender="female">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm3 11h-2v2h-2v-2H9v-2h2V9h2v2h2z"/></svg>
+                  <span>Female (أنثى)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Age, Weight, Height -->
+            <div class="calc-row">
+              <div class="calc-group">
+                <label class="calc-label" for="calcAge">Age - العمر (years)</label>
+                <div class="calc-input-box">
+                  <input type="number" id="calcAge" value="25" min="15" max="80" />
+                  <span>yrs</span>
+                </div>
+              </div>
+
+              <div class="calc-group">
+                <label class="calc-label" for="calcWeight">Weight - الوزن (KG)</label>
+                <div class="calc-input-box">
+                  <input type="number" id="calcWeight" value="78" min="30" max="200" />
+                  <span>kg</span>
+                </div>
+              </div>
+
+              <div class="calc-group">
+                <label class="calc-label" for="calcHeight">Height - الطول (CM)</label>
+                <div class="calc-input-box">
+                  <input type="number" id="calcHeight" value="175" min="100" max="230" />
+                  <span>cm</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Fitness Goal Select -->
+            <div class="calc-group">
+              <label class="calc-label">Fitness Goal (الهدف من التمرين)</label>
+              <div class="calc-goal-options">
+                <button type="button" class="goal-btn" data-goal="loss">
+                  <span class="goal-icon">🔥</span>
+                  <div class="goal-text">
+                    <strong>Fat Loss / Cutting</strong>
+                    <small>تخسيس وتنشيف الدهون</small>
+                  </div>
+                </button>
+                <button type="button" class="goal-btn is-active" data-goal="gain">
+                  <span class="goal-icon">🚀</span>
+                  <div class="goal-text">
+                    <strong>Weight & Muscle Gain</strong>
+                    <small>زيادة وزن وبناء عضلات</small>
+                  </div>
+                </button>
+                <button type="button" class="goal-btn" data-goal="maintain">
+                  <span class="goal-icon">💪</span>
+                  <div class="goal-text">
+                    <strong>Lean Muscle & Maintain</strong>
+                    <small>ثبات وصحة عضلية</small>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Activity Level Select -->
+            <div class="calc-group">
+              <label class="calc-label">Activity Level (مستوى النشاط اليومي)</label>
+              <div class="calc-activity-grid">
+                <button type="button" class="activity-btn" data-act="1.2">
+                  <span class="act-title">Sedentary</span>
+                  <small>خامل / مكتبي</small>
+                </button>
+                <button type="button" class="activity-btn is-active" data-act="1.375">
+                  <span class="act-title">Light (1-3 days)</span>
+                  <small>نشاط خفيف</small>
+                </button>
+                <button type="button" class="activity-btn" data-act="1.55">
+                  <span class="act-title">Moderate (3-5 days)</span>
+                  <small>نشاط متوسط</small>
+                </button>
+                <button type="button" class="activity-btn" data-act="1.725">
+                  <span class="act-title">Active (6-7 days)</span>
+                  <small>نشاط عالٍ</small>
+                </button>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-full calc-submit-btn" id="calcSubmitBtn">
+              ⚡ Calculate Now (احسب الآن)
+            </button>
+          </div>
+
+          <!-- Right Results Panel -->
+          <div class="calc-results-panel" id="calcResultsPanel">
+            <div class="results-header">
+              <span class="res-eyebrow">TDEE Target (السعرات اليومية)</span>
+              <div class="res-calories-box">
+                <strong id="resTdeeNum">2,650</strong>
+                <small>Calories / Day (سعرة/يوم)</small>
+              </div>
+              <div class="res-bmr-line">BMR Base (معدل الأيض): <span id="resBmrNum">1,620</span> Calories</div>
+            </div>
+
+            <!-- Macro Breakdown Bars -->
+            <div class="results-macros">
+              <h4>Macro Split Breakdown (الماكروز اليومية)</h4>
+              
+              <div class="macro-item">
+                <div class="macro-meta">
+                  <span>Protein (بروتين)</span>
+                  <strong id="resProteinVal">156g (25%)</strong>
+                </div>
+                <div class="macro-progress"><div class="macro-bar protein-bar" id="barProtein" style="width: 25%"></div></div>
+              </div>
+
+              <div class="macro-item">
+                <div class="macro-meta">
+                  <span>Carbohydrates (كارب)</span>
+                  <strong id="resCarbsVal">330g (50%)</strong>
+                </div>
+                <div class="macro-progress"><div class="macro-bar carbs-bar" id="barCarbs" style="width: 50%"></div></div>
+              </div>
+
+              <div class="macro-item">
+                <div class="macro-meta">
+                  <span>Healthy Fats (دهون صحية)</span>
+                  <strong id="resFatsVal">73g (25%)</strong>
+                </div>
+                <div class="macro-progress"><div class="macro-bar fats-bar" id="barFats" style="width: 25%"></div></div>
+              </div>
+            </div>
+
+            <!-- Recommended Stack (منتجات مقترحة) -->
+            <div class="results-stack">
+              <h4>Recommended Stack (منتجات مقترحة لنهجك)</h4>
+              <div class="recommended-products-grid" id="recommendedProductsGrid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 <span>Balance Gym</span>. All rights reserved.</p>
+        <div class="footer-quotes">
+          <span>No Pain No Gain</span>
+          <span>·</span>
+          <span>Stealth Gym Edition</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

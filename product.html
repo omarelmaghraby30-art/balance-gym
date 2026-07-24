@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product | Balance Gym</title>
+  <meta name="description" content="View premium supplement details at Balance Gym — Egypt's top supplement store." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- Ticker -->
+  <div class="ticker-bar" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-item">No Pain, No Gain <span class="ticker-dot"></span></span>
+      <span class="ticker-item">100% Authentic Supplements <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Train Hard, Win Easy <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Your Only Limit Is You <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Beast Mode: ON <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Champions Are Made, Not Born <span class="ticker-dot"></span></span>
+      <span class="ticker-item">No Pain, No Gain <span class="ticker-dot"></span></span>
+      <span class="ticker-item">100% Authentic Supplements <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Train Hard, Win Easy <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Your Only Limit Is You <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Beast Mode: ON <span class="ticker-dot"></span></span>
+      <span class="ticker-item">Champions Are Made, Not Born <span class="ticker-dot"></span></span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="Balance Gym" />
+        <span class="brand-text">Balance <span>Gym</span></span>
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <ul>
+          <li><a href="index.html#protein">Protein</a></li>
+          <li><a href="index.html#creatine">Creatine</a></li>
+          <li><a href="index.html#vitamins">Vitamins</a></li>
+          <li><a href="checkout.html" class="nav-cta">Order Now →</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="checkout.html" class="cart-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+          </svg>
+          <span class="cart-badge" data-cart-count hidden>0</span>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="productContent"></main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <p class="footer-copy">© 2026 <span>Balance Gym</span>. All rights reserved.</p>
+        <div class="footer-quotes">
+          <span>No Pain · No Gain</span>
+          <span>Beast Mode ON</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Order Button -->
+  <a id="floatingWa" href="https://wa.me/201023611198" target="_blank" rel="noopener noreferrer" aria-label="Order on WhatsApp">
+    <div class="wa-icon-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </div>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <button id="scrollTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14z" />
+    </svg>
+  </button>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    const container = document.getElementById('productContent');
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id');
+    const product = PRODUCTS[id];
+
+    if (!product) {
+      container.innerHTML = `
+        <div class="not-found">
+          <div style="font-size:4rem;margin-bottom:20px">🏋️</div>
+          <h1>Product Not Found</h1>
+          <p>The product you're looking for isn't available right now.</p>
+          <a href="index.html" class="btn btn-primary">Back to Store →</a>
+        </div>`;
+    } else {
+      document.title = `${product.name} | Balance Gym`;
+      let selectedSize = 40;
+
+      function render() {
+        const price = product.prices[selectedSize];
+
+        container.innerHTML = `
+          <div class="product-page">
+            <div class="container">
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">/</span>
+                <a href="index.html#${product.category}">${product.categoryLabel}</a>
+                <span class="sep">/</span>
+                <span>${product.name}</span>
+              </nav>
+
+              <div class="product-layout">
+                <div class="product-gallery">
+                  <img src="${product.image}" alt="${product.name}" />
+                </div>
+
+                <div class="product-info-block">
+                  <p class="brand-tag">${product.brand}</p>
+                  <h1>${product.name}</h1>
+
+                  <div class="product-flavor-pill">
+                    🍫 Flavor: <span>${product.flavor}</span>
+                  </div>
+
+                  <p class="product-desc">${product.desc}</p>
+
+                  <div class="specs">
+                    ${product.specs.map(s => `<span class="spec-chip">${s}</span>`).join('')}
+                  </div>
+
+                  <div class="size-block">
+                    <h3>Choose Your Size</h3>
+                    <div class="size-grid">
+                      <button type="button" class="size-option ${selectedSize === 40 ? 'is-selected' : ''}" data-size="40">
+                        <span class="num">40</span>
+                        <span class="unit">Servings</span>
+                      </button>
+                      <button type="button" class="size-option ${selectedSize === 80 ? 'is-selected' : ''}" data-size="80">
+                        <span class="num">80</span>
+                        <span class="unit">Servings</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="price-block">
+                    <span class="price-value">${formatPrice(price)}</span>
+                    <span class="price-currency">EGP</span>
+                  </div>
+
+                  <div class="product-actions">
+                    <button type="button" class="btn btn-primary" id="orderNow">
+                      Order Now →
+                    </button>
+                    <button type="button" class="btn btn-outline" id="addCart">
+                      Add to Cart
+                    </button>
+                    <a href="${buildWaOrderUrl(product.name, selectedSize, price)}" class="btn btn-whatsapp" target="_blank" rel="noopener" id="waOrder" style="flex:1;min-width:140px">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                      WhatsApp Order
+                    </a>
+                  </div>
+
+                  <div class="product-trust">
+                    <div class="trust-item">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                      100% Authentic & Imported
+                    </div>
+                    <div class="trust-item">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+                      Fast Delivery — All Egypt (2-4 Days)
+                    </div>
+                    <div class="trust-item">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+                      Expert Support Available 24/7
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>`;
+
+        // Size selection
+        container.querySelectorAll('.size-option').forEach(btn => {
+          btn.addEventListener('click', () => {
+            selectedSize = parseInt(btn.dataset.size, 10);
+            render();
+          });
+        });
+
+        // Add to cart
+        document.getElementById('addCart').addEventListener('click', () => {
+          addToCart(product.id, selectedSize);
+          showToast('Added to cart! 🛒');
+        });
+
+        // Order now
+        document.getElementById('orderNow').addEventListener('click', () => {
+          addToCart(product.id, selectedSize);
+          window.location.href = 'checkout.html';
+        });
+      }
+
+      render();
+    }
+  </script>
+</body>
+
+</html>
